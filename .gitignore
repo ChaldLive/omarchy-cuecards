@@ -1,0 +1,47 @@
+# Operating system artefacts
+.DS_Store
+Thumbs.db
+
+# Editor artefacts
+*.swp
+*.swo
+*.bak
+*~
+.nvimlog
+
+# QML and Qt generated files
+.qmlcache/
+*.qmlc
+*.jsc
+*.qmltypes
+.qmlls.ini
+
+# Build artefacts
+/build/
+/dist/
+/target/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# Qt Creator
+*.pro.user*
+CMakeLists.txt.user*
+
+# Logs and temporary files
+*.log
+*.tmp
+/cache/
+/tmp/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration and personal cue cards
+/config.local.json
+/cards.local/
+
+# Local development experiments
+/scratch/
