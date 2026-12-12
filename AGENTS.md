@@ -40,6 +40,15 @@ Experimentation drives iteration; iteration drives evolution.
 - Minimise external dependencies.
 - Keep the system local and independent of cloud services.
 
+### Upstream integrity
+
+- Never modify upstream Omarchy installation files.
+- Keep the plugin independently installable and removable.
+- Use supported extension and configuration mechanisms.
+- If the upstream architecture prevents an intended
+  implementation, stop and discuss alternatives before
+  proceeding.
+
 ### Initial scope
 
 The first working implementation should provide:
